@@ -107,6 +107,9 @@ const Dashboard = () => {
           />
           <Route path="/reports" element={<Reports />} />
           <Route path="/settings" element={<Settings />} />
+         
+  
+
         </Routes>
       </main>
     </div>
